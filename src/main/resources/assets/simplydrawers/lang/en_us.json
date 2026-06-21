@@ -1,13 +1,3 @@
 {
-  "itemGroup.simplydrawers": "Example Mod Tab",
-  "block.simplydrawers.example_block": "Example Block",
-  "item.simplydrawers.example_item": "Example Item",
 
-  "simplydrawers.configuration.title": "Simply Drawers Configs",
-  "simplydrawers.configuration.section.simplydrawers.common.toml": "Simply Drawers Configs",
-  "simplydrawers.configuration.section.simplydrawers.common.toml.title": "Simply Drawers Configs",
-  "simplydrawers.configuration.items": "Item List",
-  "simplydrawers.configuration.logDirtBlock": "Log Dirt Block",
-  "simplydrawers.configuration.magicNumberIntroduction": "Magic Number Text",
-  "simplydrawers.configuration.magicNumber": "Magic Number"
 }
